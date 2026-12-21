@@ -11,7 +11,7 @@ A Progressive Web App that pulls live stock market data from US and European exc
 | Type | Installable PWA (desktop + mobile) |
 | Markets | US (NYSE, NASDAQ) and Europe (XETRA, Euronext, LSE, SIX, Borsa Italiana, OMX…) |
 | Core features | Watchlist, symbol search, live quotes, candlestick/line charts, market indices (S&P 500, DAX, FTSE 100, CAC 40, STOXX 50) |
-| Nice-to-haves | Price alerts via push notifications, offline chart history, dark mode |
+| Nice-to-haves | Price alerts via push notifications (later, not v1), offline chart history, light/dark theme toggle (light default) |
 | Data tier | Free-tier APIs deliver **delayed** quotes (often 15 min) → UI must label data as "delayed" vs "real-time" honestly |
 
 ## 2. Key Constraints & Assumptions
@@ -164,13 +164,13 @@ lastQuotes: { symbol: string; price: number; changePct: number; ts: number }[]
 - **PWA audit:** Lighthouse CI in pipeline (installability, offline, perf)
 - **Monitoring:** Worker error rate + provider latency logs
 
-## 12. Open Questions (decide before M1)
+## 12. Open Questions (decided)
 
-1. Which exchanges matter most beyond US? (XETRA / Euronext / LSE priority order?)
-2. Is 15-min delayed data acceptable on free tiers, or is a paid real-time provider in budget?
-3. Do you want price alerts (push notifications) in v1, or later?
-4. Any preference on UI style (dark trading-terminal look vs clean light dashboard)?
+1. **Which exchanges matter most beyond US?** → **XETRA** (priority). Other EU exchanges (Euronext, LSE, etc.) can follow later.
+2. **Is 15-min delayed data acceptable on free tiers, or is a paid real-time provider in budget?** → **15-min delayed (free tier) is acceptable.** No paid provider/budget.
+3. **Do you want price alerts (push notifications) in v1, or later?** → **No, not in v1** (later milestone).
+4. **Any preference on UI style?** → **Clean light** default, with an option to switch (light/dark theme toggle).
 
 ---
 
-**First step:** confirm answers to the open questions, then start M0 (scaffold) and M1 (proxy + first provider).
+**First step:** start M0 (scaffold) and M1 (proxy + first provider), using XETRA as the initial EU exchange and free-tier delayed data.
