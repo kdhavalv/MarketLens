@@ -1,1 +1,26 @@
 # MarketLens
+
+A Progressive Web App for live US & European stock market quotes and charts.
+
+## Status
+
+M0 (scaffold) complete: Vite + React + TypeScript, Tailwind CSS, installable PWA shell.
+See [plan.md](plan.md) for the full roadmap (M0–M5).
+
+## Stack
+
+- React 19 + TypeScript + Vite
+- Tailwind CSS v4
+- `vite-plugin-pwa` (Workbox service worker, web manifest)
+- Planned: TradingView Lightweight Charts, TanStack Query, Zustand, Dexie (IndexedDB)
+- Planned backend: Cloudflare Worker as market-data proxy (US + EU providers)
+
+## Getting started
+
+```bash
+npm install
+npm run dev      # start dev server
+npm run build    # type-check + production build (generates service worker)
+npm run preview  # preview the production build
+npm run lint     # oxlint
+```
