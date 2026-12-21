@@ -24,3 +24,11 @@ npm run build    # type-check + production build (generates service worker)
 npm run preview  # preview the production build
 npm run lint     # oxlint
 ```
+
+## Deployment
+
+The PWA is deployed to GitHub Pages by `.github/workflows/deploy.yml` on every push to `main`:
+
+- URL: https://kdhavalv.github.io/MarketLens/
+- Vite `base` is `/MarketLens/` (see `vite.config.ts`)
+- One-time setup: repo **Settings → Pages → Build and deployment → Source: GitHub Actions**

@@ -60,7 +60,7 @@ A Progressive Web App that pulls live stock market data from US and European exc
 | PWA | vite-plugin-pwa (Workbox) | Manifest, precache, runtime caching strategies |
 | Backend | Cloudflare Worker + KV | Cheap, fast, colocated with cache |
 | Testing | Vitest, Playwright, Lighthouse CI | Unit → E2E → PWA audit |
-| Deploy | Cloudflare Pages (app) + Workers (API) | Single platform, generous free tier |
+| Deploy | GitHub Pages (app) + Cloudflare Workers (API) | Free, no extra hosting account for the frontend |
 
 ## 5. Data Sources & API Strategy
 
@@ -138,7 +138,7 @@ lastQuotes: { symbol: string; price: number; changePct: number; ts: number }[]
 
 | # | Deliverable | Est. |
 |---|---|---|
-| M0 | Repo scaffold, PWA shell, Tailwind, deploy pipeline to Cloudflare | 0.5 day |
+| M0 | Repo scaffold, PWA shell, Tailwind, deploy pipeline to GitHub Pages | 0.5 day |
 | M1 | Worker proxy: provider integration, quote + candles + search endpoints, caching | 1–2 days |
 | M2 | Watchlist, symbol search, candlestick chart page with timeframe switcher | 2 days |
 | M3 | Live stream, market-hours awareness, connection states, reconnect logic | 1–2 days |

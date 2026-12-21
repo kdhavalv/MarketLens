@@ -9,7 +9,11 @@ function App() {
     <div className="min-h-dvh bg-slate-950 text-slate-100">
       <header className="sticky top-0 z-10 border-b border-slate-800 bg-slate-950/80 backdrop-blur">
         <div className="mx-auto flex max-w-5xl items-center gap-3 px-4 py-3">
-          <img src="/favicon.svg" alt="" className="h-7 w-7" />
+          <img
+            src={`${import.meta.env.BASE_URL}favicon.svg`}
+            alt=""
+            className="h-7 w-7"
+          />
           <h1 className="text-lg font-semibold tracking-tight">
             Market<span className="text-sky-400">Lens</span>
           </h1>
