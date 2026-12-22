@@ -1,0 +1,19 @@
+name = "marketlens-api"
+main = "src/index.ts"
+compatibility_date = "2026-03-17"
+
+# Set secrets with:
+#   wrangler secret put TWELVE_DATA_API_KEY
+#
+# KV namespace for API response caching (created via wrangler).
+# Replace with your own IDs from:
+#   npx wrangler kv namespace create CACHE
+#   npx wrangler kv namespace create CACHE --preview
+[[kv_namespaces]]
+binding = "CACHE"
+id = "REPLACE_WITH_KV_NAMESPACE_ID"
+preview_id = "REPLACE_WITH_PREVIEW_KV_NAMESPACE_ID"
+
+[vars]
+# Comma-separated origins allowed to call the API (in addition to localhost).
+ALLOWED_ORIGINS = "https://kdhavalv.github.io"
